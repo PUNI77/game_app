@@ -1,6 +1,6 @@
 package com.game_puni.game_app.controller;
 
-import com.game_puni.game_app.dto.RechargeRequest; // Create this DTO
+import com.game_puni.game_app.dto.RechargeRequest;
 import com.game_puni.game_app.entity.Member;
 import com.game_puni.game_app.entity.recharge;
 import com.game_puni.game_app.Services.MemberService;

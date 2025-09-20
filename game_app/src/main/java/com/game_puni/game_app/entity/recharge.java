@@ -53,9 +53,5 @@ public class recharge {
         this.amount = amount;
         this.member = member;
     }
-    public void setMember(com.game_puni.game_app.entity.Member member2) {
-        // TODO Auto-generated method stub
-        throw new UnsupportedOperationException("Unimplemented method 'setMember'");
-    }
     
 }
